@@ -1,0 +1,12 @@
+# Ignore data and model artifacts
+data/
+runs/
+output/
+results/
+
+# Ignore Python cache and environments
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/

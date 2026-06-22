@@ -1,0 +1,18 @@
+# configs/train.yaml
+
+project:
+  name: "mpdd_metal_plate"
+  data_dir: "data/mpdd/metal_plate/"
+
+model:
+  backbone: "resnet18"
+  coreset_sampling_ratio: 0.05
+  input_size: 512
+
+trainer:
+  max_epochs: 1
+  batch_size: 8
+  num_workers: 4
+
+visualizer:
+  threshold: 0.9
