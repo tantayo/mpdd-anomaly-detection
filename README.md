@@ -58,6 +58,7 @@ The pipeline generates side-by-side overlays highlighting detected defects.
 
 ## System Notes & Constraints
 
+* **Dataset Source:** This pipeline is designed to work with the **Metal Parts Defect Detection (MPDD)** dataset. You can find the original data and citation information here: [MPDD Dataset Repository](https://github.com/stepanje/MPDD).
 * Cleared Output Directories: The visualizer callback clears its target output directory upon initialization to prevent ghosting errors.
 * Double Image Resizing: Images are forced to 512x512 in two places (dataloader and model pre-processor) to guarantee dimensional stability.
 * Color Normalization: Test heatmaps must match standard ImageNet normalization (mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]).
